@@ -1,0 +1,19 @@
+# Dataset
+data/
+*.csv
+
+# Generated plots
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# System
+.DS_Store
+Thumbs.db
